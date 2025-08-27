@@ -167,7 +167,11 @@ function selectAnswer(event) {
                     if (currentQuestionIndex < quizQuestions.length) {
                               showQuestion();
                     } else {
-                              showResults();
+                        progressBar.style.width = "100%";
+                        setTimeout(() => {
+                          showResults();
+                        }, 300); 
+                              
                     }
           }, 500); // 1 second delay
 }
