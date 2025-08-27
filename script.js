@@ -168,10 +168,10 @@ function selectAnswer(event) {
                               showQuestion();
                     } else {
                         progressBar.style.width = "100%";
+                        
                         setTimeout(() => {
-                          showResults();
-                        }, 300); 
-                              
+                          showResults();   
+                        }, 500);
                     }
           }, 500); // 1 second delay
 }
